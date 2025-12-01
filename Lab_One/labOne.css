@@ -1,0 +1,57 @@
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    header, footer {
+      background: #eee;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .layout {
+      display: flex;
+    }
+
+    nav, main, aside {
+      border: 1px solid #ccc;
+      overflow: auto;    
+    }
+
+    nav {
+      width: 33%;           
+    }
+
+    main {
+      flex: 1;              
+    }
+
+    aside {
+      width: 20%;           
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .textContainer {
+      padding: 30px;
+    }
+
+    
+    @media (max-width: 800px) {
+      .layout {
+        flex-direction: column;
+      }
+
+      nav, main, aside {
+        width: 100%;
+        max-height: none; /* Get Rid of auto scroll */
+      }
+    }
